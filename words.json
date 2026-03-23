@@ -1,0 +1,433 @@
+[
+  {
+    "en": "Ask",
+    "phonetic_tr": "ASK",
+    "tr": "sormak / istemek",
+    "example_en": "Can I ask a question?",
+    "example_tr": "Bir soru sorabilir miyim?",
+    "example_phonetic_tr": "Ken ay ask e kuesçın?",
+    "lesson": {
+      "title": "Ask",
+      "meaning": "Birine soru sormak veya birinden bir şey istemek.",
+      "memory_hook": "Dergide gördüğün o harika ceketin fiyatını kasiyere sormaya utanıyorsun. Soruları zihninde bir <span class='text-sky-400 font-black'>ASKI</span>'ya asıyorsun. Çekinme, askıdan al ve <span class='text-sky-400 font-black'>SOR</span>!",
+      "deep_dive": "A1-A2 seviyesinde bilmen gereken altın kural şudur: 'Ask' iki anlama gelir ve kullanımı çok nettir.<br><br>1. <b>Soru Sormak:</b> Araya hiçbir ek girmez. Direkt kişiyi söylersin.<br>👉 <i>Ask Ali (Ali'ye sor), Ask the teacher (Hocaya sor).</i><br><br>2. <b>Bir şey İstemek:</b> Birinden bir nesne veya yardım istiyorsan, istenen şeyden önce mutlaka <b>'for'</b> koymalısın. Kural: Ask + (Kişi) + for + (İstenen Şey).<br>👉 <i>Ask for water (Su iste)</i> veya <i>Ask him for help (Ondan yardım iste).</i>",
+      "grammar_tip": "Geçmiş zaman (V2) hali düzenlidir ve sonuna -ed alarak 'Asked' (askt) şeklinde okunur.",
+      "common_mistakes": "Türkçede 'Ona sor' derken yönelme eki kullanırız ama İngilizcede 'Ask to him' DENMEZ! Doğrusu direkt olarak 'Ask him' şeklindedir.",
+      "examples": [
+        { "level": "Temel", "en": "Don't ask me.", "tr": "Bana sorma.", "ph": "Dont ask mi." },
+        { "level": "Temel", "en": "Ask him for money.", "tr": "Ondan para iste.", "ph": "Ask him for mani." },
+        { "level": "Orta", "en": "Can I ask you a question?", "tr": "Sana bir soru sorabilir miyim?", "ph": "Ken ay ask yu e kuesçın?" }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "Can I ask a question?", "tr": "Bir soru sorabilir miyim?", "ph": "Ken ay ask e kuesçın?" },
+      { "sender": "B", "en": "Yes, of course.", "tr": "Evet, elbette.", "ph": "Yes, of kors." },
+      { "sender": "A", "en": "Where is the hospital?", "tr": "Hastane nerede?", "ph": "Ver iz dı haspitıl?" },
+      { "sender": "B", "en": "Ask the police officer.", "tr": "Polis memuruna sor.", "ph": "Ask dı polis ofisır." }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Garsonu çağırdın ve ondan 'menüyü isteyeceksin'. Hangi kalıbı kullanmalısın?", "options": ["Ask the menu", "Ask for the menu", "Look the menu", "Say the menu"], "answer": 1, "explanation": "Bir nesneyi (menüyü) talep ettiğimiz için formülümüz gereği araya 'for' gelmelidir: Ask for the menu." },
+        { "type": "audio", "audio_text": "I want to ask a question.", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Sana inanmak istiyorum.", "Bir soru sormak istiyorum.", "Menüyü isteyebilir miyim?", "Bana soru sorma."], "answer": 1, "explanation": "Want = istemek, ask a question = soru sormak. İkisi birleşince 'Soru sormak istiyorum' olur." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Bana sorma.", "words": ["ask", "me", "Don't"], "correct_order": ["Don't", "ask", "me"], "explanation": "İngilizcede birine 'yapma' derken (emir kipinin olumsuzu) cümlenin en başına 'Don't' getirilir. Sıralama: Don't + Ask + Me şeklindedir." },
+        { "type": "typing", "q": "İngilizcede 'sormak' veya 'istemek' kelimesini yaz:", "answer": "ask", "explanation": "İngilizcede sormak veya bir şey talep etmek fiili 'ask' olarak yazılır." }
+      ]
+    }
+  },
+  {
+    "en": "Believe",
+    "phonetic_tr": "BİLİİV",
+    "tr": "inanmak",
+    "example_en": "I believe you.",
+    "example_tr": "Sana inanıyorum.",
+    "example_phonetic_tr": "Ay biliiv yu.",
+    "lesson": {
+      "title": "Believe",
+      "meaning": "Bir şeyin doğru olduğunu düşünmek, birine güvenmek.",
+      "memory_hook": "Karşındaki kişi sana o kadar saçma bir yalan söylüyor ki, duyduklarına <span class='text-sky-400 font-black'>BİL</span>e <span class='text-sky-400 font-black'>İYİV</span> iğrenç diyerek <span class='text-sky-400 font-black'>İNANMIYORSUN</span>.",
+      "deep_dive": "A1-A2 seviyesinde bilmen gereken en önemli kural: 'Believe' fiziksel bir eylem (koşmak, yürümek gibi) değildir. Zihinsel bir durumdur. Bu yüzden İngilizcede asla 'I am believing' (İnanıyorum) şeklinde şimdiki zaman eki (-ing) almaz. Türkçe çevirisi 'Şu an inanıyorum' olsa bile, İngilizcede her zaman geniş zamanla 'I believe you' denir.",
+      "grammar_tip": "Bir kişinin anlattığına inanıyorsak direkt 'believe' deriz (I believe him). Ancak bir şeyin var olduğuna inanıyorsak araya 'in' girer (I believe in magic - Sihre inanırım).",
+      "common_mistakes": "'Sana inanıyorum' demek için 'I believe to you' DENMEZ. Tıpkı 'Ask' fiilindeki gibi, araya yönelme edatı (to) konmaz. Doğrusu 'I believe you' şeklindedir.",
+      "examples": [
+        { "level": "Temel", "en": "Believe me.", "tr": "Bana inan.", "ph": "Biliiv mi." },
+        { "level": "Temel", "en": "I don't believe it.", "tr": "Buna inanmıyorum.", "ph": "Ay dont biliiv it." },
+        { "level": "Orta", "en": "Do you believe in ghosts?", "tr": "Hayaletlere inanır mısın?", "ph": "Du yu biliiv in gosts?" }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "I saw a UFO yesterday!", "tr": "Dün bir UFO gördüm!", "ph": "Ay sov e yufo yestırdey!" },
+      { "sender": "B", "en": "I don't believe you.", "tr": "Sana inanmıyorum.", "ph": "Ay dont biliiv yu." },
+      { "sender": "A", "en": "Really! Look at my photo.", "tr": "Gerçekten! Fotoğrafıma bak.", "ph": "Riyıli! Luk et may foto." },
+      { "sender": "B", "en": "Wow, I believe it now.", "tr": "Vay canına, şimdi inandım.", "ph": "Vav, ay biliiv it nav." }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Biri sana çok şaşırtıcı bir şey söyledi. 'Buna inanamıyorum!' demek için hangisini seçersin?", "options": ["I don't look it.", "I can't believe it!", "I am not believing.", "Make a believe."], "answer": 1, "explanation": "'I can't believe it!' İngilizcede günlük hayatta şaşkınlık belirtmek için kullanılan en temel ve yaygın kalıptır." },
+        { "type": "audio", "audio_text": "Do you believe me?", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Sana inanıyorum.", "Hayaletlere inanır mısın?", "Bana inanıyor musun?", "Buna inanamıyorum."], "answer": 2, "explanation": "Do you = yapar mısın/eder misin (soru kalıbı), believe = inanmak, me = bana. Birleşince 'Bana inanıyor musun?' olur." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Bana inanmak zorundasın.", "words": ["to", "have", "me", "You", "believe"], "correct_order": ["You", "have", "to", "believe", "me"], "explanation": "A1-A2'de sıkça kullanılan zorunluluk bildiren 'have to' kalıbı fiilden önce gelir. Sıralama: Sen (You) + zorundasın (have to) + inanmak (believe) + bana (me)." },
+        { "type": "typing", "q": "İngilizcede 'inanmak' kelimesini yaz:", "answer": "believe", "explanation": "İngilizcede inanmak kelimesi 'believe' olarak yazılır." }
+      ]
+    }
+  },
+  {
+    "en": "Break",
+    "phonetic_tr": "BREYK",
+    "tr": "kırmak / mola vermek",
+    "example_en": "Don't break the glass.",
+    "example_tr": "Bardağı kırma.",
+    "example_phonetic_tr": "Dont breyk dı glas.",
+    "lesson": {
+      "title": "Break",
+      "meaning": "Bir eşyayı parçalamak, kırmak veya bir işe mola vermek.",
+      "memory_hook": "Elindeki çok pahalı porselen bardağı yanlışlıkla elinden <span class='text-blue-500 font-black bg-white px-1 rounded'>BIRAK</span>ıyorsun ve yere düşüp <span class='text-blue-500 font-black bg-white px-1 rounded'>KIRILIYOR</span>.",
+      "deep_dive": "İngilizce öğrenirken 'Break' için en önemli iki kural şudur:<br><br>1. <b>Fiziksel Kırmak:</b> Bir eşyayı bozmak veya parçalamak. 👉 <i>Don't break the window (Camı kırma).</i><br><br>2. <b>Mola Vermek:</b> İngilizcede mola vermek için her zaman 'take a break' veya 'have a break' kalıbı kullanılır. 👉 <i>Let's take a break (Hadi mola verelim).</i>",
+      "grammar_tip": "Geçmiş zaman (V2) hali düzensizdir. 'Breaked' DENMEZ, doğrusu 'Broke' (brok) şeklindedir.",
+      "common_mistakes": "'Mola yapalım' derken Türkçeden çevirip 'Make a break' veya 'Do a break' DENMEZ! İngilizler molayı 'alır' (take). Doğrusu: Take a break.",
+      "examples": [
+        { "level": "Temel", "en": "I need a break.", "tr": "Bir molaya ihtiyacım var.", "ph": "Ay niid e breyk." },
+        { "level": "Temel", "en": "Don't break my phone.", "tr": "Telefonumu kırma.", "ph": "Dont breyk may fon." },
+        { "level": "Orta", "en": "He broke his leg yesterday.", "tr": "O dün bacağını kırdı.", "ph": "Hi brok hiz leg yestırdey." }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "I am very tired.", "tr": "Çok yorgunum.", "ph": "Ay em veri tayırd." },
+      { "sender": "B", "en": "Let's take a break.", "tr": "Hadi mola verelim.", "ph": "Lets teyk e breyk." },
+      { "sender": "A", "en": "Good idea. My legs hurt.", "tr": "İyi fikir. Bacaklarım ağrıyor.", "ph": "Gud aydiya. May legz hört." },
+      { "sender": "B", "en": "Okay, we can sit here.", "tr": "Tamam, burada oturabiliriz.", "ph": "Okey, vi ken sit hiir." }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Arkadaşınla İngilizce çalışıyorsun ve çok yoruldun. 'Hadi mola verelim' demek için hangi kalıbı kullanırsın?", "options": ["Let's make a break", "Let's do a break", "Let's take a break", "Let's give a break"], "answer": 2, "explanation": "İngilizcede 'mola vermek' için daima 'take a break' veya 'have a break' kalıbı kullanılır. Make, do veya give fiilleri kullanılmaz." },
+        { "type": "audio", "audio_text": "Don't break the glass.", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Bardağı kırma.", "Camı kapat.", "Molaya çıkma.", "Bardağı bana ver."], "answer": 0, "explanation": "Don't = yapma (olumsuz emir), break = kırmak, glass = bardak/cam. Birleşince 'Bardağı kırma' olur." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Camı kim kırdı?", "words": ["broke", "window", "Who", "the", "?"], "correct_order": ["Who", "broke", "the", "window", "?"], "explanation": "'Who' (kim) soru kelimesi en başa gelir. Kırma eylemi geçmişte olduğu için 'break' fiilinin V2 hali olan 'broke' kullanılır." },
+        { "type": "typing", "q": "İngilizcede 'kırmak' veya 'mola' kelimesini yaz:", "answer": "break", "explanation": "İngilizcede kırmak veya mola kelimesi 'break' olarak yazılır." }
+      ]
+    }
+  },
+  {
+    "en": "Bring",
+    "phonetic_tr": "BRİNG",
+    "tr": "getirmek",
+    "example_en": "Bring me some water.",
+    "example_tr": "Bana biraz su getir.",
+    "example_phonetic_tr": "Bring mi sam votır.",
+    "lesson": {
+      "title": "Bring",
+      "meaning": "Bir nesneyi veya kişiyi bulunduğun yere getirmek.",
+      "memory_hook": "<span class='text-blue-500 font-black bg-white px-1 rounded'>BİR İNG</span>iliz turist masana oturup senden ona Türk çayı <span class='text-blue-500 font-black bg-white px-1 rounded'>GETİRMENİ</span> istiyor.",
+      "deep_dive": "'Bring' (Getirmek) ve 'Take' (Götürmek) sürekli karıştırılır. Formül çok basittir:<br><br>👉 Bir şey sana doğru (bulunduğun yere) geliyorsa: <b>Bring</b> kullanırsın. <i>(Bring me coffee - Bana kahve getir)</i><br><br>👉 Bir şey senden uzaklaşıp başka yere gidiyorsa: <b>Take</b> kullanırsın. <i>(Take this to Ali - Bunu Ali'ye götür)</i>.",
+      "grammar_tip": "Geçmiş zaman (V2) hali tamamen değişir. 'Bringed' diye bir kelime yoktur, 'Brought' (broot) olarak yazılır ve okunur.",
+      "common_mistakes": "'Bana getir' derken 'Bring to me' denmesine gerek yoktur. İngilizler kısa yolu sever. 'Bring me' (Bana getir) demek yeterlidir.",
+      "examples": [
+        { "level": "Temel", "en": "Bring your books.", "tr": "Kitaplarınızı getirin.", "ph": "Bring yor buks." },
+        { "level": "Temel", "en": "Don't bring your dog.", "tr": "Köpeğini getirme.", "ph": "Dont bring yor dog." },
+        { "level": "Orta", "en": "Can you bring the menu, please?", "tr": "Menüyü getirebilir misiniz, lütfen?", "ph": "Ken yu bring dı menü, pliiz?" }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "I am going to the market.", "tr": "Markete gidiyorum.", "ph": "Ay em gooing tu dı markıt." },
+      { "sender": "B", "en": "Can you bring me some milk?", "tr": "Bana biraz süt getirebilir misin?", "ph": "Ken yu bring mi sam milk?" },
+      { "sender": "A", "en": "Of course. Anything else?", "tr": "Elbette. Başka bir şey?", "ph": "Of kors. Eniting els?" },
+      { "sender": "B", "en": "No, thanks.", "tr": "Hayır, teşekkürler.", "ph": "No, tenks." }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Arkadaşın mutfakta ve sen salondasın. Ondan kahveyi bulunduğun yere 'getirmesini' nasıl istersin?", "options": ["Take me coffee", "Give me coffee", "Bring me coffee", "Make me coffee"], "answer": 2, "explanation": "Kahve senden uzakta ve senin olduğun yere gelecek. Sana doğru gelen hareketler için 'Bring' (getirmek) kullanılır. 'Take' (götürmek) senden uzaklaşan şeyler içindir." },
+        { "type": "audio", "audio_text": "Bring your books.", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Kitaplarınızı getirin.", "Kitapları götürün.", "Kitaplarınızı okuyun.", "Kitaplarını unutma."], "answer": 0, "explanation": "Bring = getirmek, your = sizin, books = kitaplar. 'Kitaplarınızı getirin' emridir." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Bana biraz su getir.", "words": ["water", "me", "Bring", "some"], "correct_order": ["Bring", "me", "some", "water"], "explanation": "İngilizcede emir cümleleri direkt fiil ile başlar. Sıralama: Getir (Bring) + bana (me) + biraz (some) + su (water) şeklindedir." },
+        { "type": "typing", "q": "İngilizcede 'getirmek' kelimesini yaz:", "answer": "bring", "explanation": "İngilizcede getirmek eylemi 'bring' olarak yazılır." }
+      ]
+    }
+  }
+
+,
+  {
+    "en": "Buy",
+    "phonetic_tr": "BAY",
+    "tr": "satın almak",
+    "example_en": "I want to buy a car.",
+    "example_tr": "Bir araba satın almak istiyorum.",
+    "example_phonetic_tr": "Ay vant tu bay e kar.",
+    "lesson": {
+      "title": "Buy",
+      "meaning": "Para karşılığında bir şeye sahip olmak.",
+      "memory_hook": "<span class='text-blue-500 font-black bg-white px-1 rounded'>BAY</span>ilerde hiç sıfır araba kalmamış, hepsi zenginler tarafından <span class='text-blue-500 font-black bg-white px-1 rounded'>SATIN ALINMIŞ</span>.",
+      "deep_dive": "İngilizcede bir şeyi parayla alıyorsan mutlaka 'Buy' fiilini kullanmalısın. Gidip bir yerden fiziksel olarak bir şeyi almak (örneğin masadan almak) ise 'Take' fiilidir. İkisini karıştırmamalısın.<br><br>👉 <i>Buy a ticket (Bilet satın almak)</i><br>👉 <i>Take the ticket (Bileti masadan almak)</i>",
+      "grammar_tip": "Geçmiş zaman (V2) hali düzensizdir. 'Buyed' KESİNLİKLE DENMEZ! Doğrusu 'Bought' (boot) şeklindedir.",
+      "common_mistakes": "'Ona bir hediye aldım' derken Türkçedeki yönelme ekine kanıp 'I bought a gift to him' demek yanlıştır. İngilizler bunu 'I bought him a gift' (Ona bir hediye satın aldım) şeklinde kullanır.",
+      "examples": [
+        { "level": "Temel", "en": "Don't buy it.", "tr": "Onu satın alma.", "ph": "Dont bay it." },
+        { "level": "Temel", "en": "I need to buy water.", "tr": "Su satın almam lazım.", "ph": "Ay niid tu bay votır." },
+        { "level": "Orta", "en": "Where did you buy this?", "tr": "Bunu nereden satın aldın?", "ph": "Ver did yu bay dis?" }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "I like your shoes.", "tr": "Ayakkabılarını beğendim.", "ph": "Ay layk yor şuuz." },
+      { "sender": "B", "en": "Thanks, I bought them yesterday.", "tr": "Teşekkürler, onları dün satın aldım.", "ph": "Tenks, ay boot dem yestırdey." },
+      { "sender": "A", "en": "Where did you buy them?", "tr": "Nereden satın aldın?", "ph": "Ver did yu bay dem?" },
+      { "sender": "B", "en": "At the new mall.", "tr": "Yeni alışveriş merkezinden.", "ph": "Et dı niyu mol." }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Masadaki kalemi eline almak ile marketten kalem satın almak eylemlerinin İngilizce karşılıkları sırasıyla nedir?", "options": ["Take / Take", "Buy / Take", "Take / Buy", "Buy / Buy"], "answer": 2, "explanation": "Masadan fiziksel olarak almak 'Take', para verip satın almak 'Buy' fiilidir." },
+        { "type": "audio", "audio_text": "I want to buy a house.", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Bir araba satın almak istiyorum.", "Evde kalmak istiyorum.", "Bir ev satın almak istiyorum.", "Bunu satın alma."], "answer": 2, "explanation": "Want = istemek, buy = satın almak, house = ev. Cümle 'Bir ev satın almak istiyorum' anlamına gelir." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Bunu satın alma.", "words": ["buy", "this", "Don't"], "correct_order": ["Don't", "buy", "this"], "explanation": "Emir cümlelerini olumsuz yaparken 'Don't' başa gelir. Sıralama: Don't + buy (satın alma) + this (bunu)." },
+        { "type": "typing", "q": "İngilizcede 'satın almak' kelimesini yaz:", "answer": "buy", "explanation": "İngilizcede parayla bir şey satın almak 'buy' olarak yazılır." }
+      ]
+    }
+  }
+,
+  {
+    "en": "Call",
+    "phonetic_tr": "KOL",
+    "tr": "aramak / isimlendirmek",
+    "example_en": "Call me tomorrow.",
+    "example_tr": "Beni yarın ara.",
+    "example_phonetic_tr": "Kol mi tumarrov.",
+    "lesson": {
+      "title": "Call",
+      "meaning": "Birisini telefonla aramak veya birine bir isimle seslenmek.",
+      "memory_hook": "Telefonunun kablosu koptu, uzaktaki arkadaşının seni telefonla <span class='text-blue-500 font-black bg-white px-1 rounded'>ARAMASI</span> için <span class='text-blue-500 font-black bg-white px-1 rounded'>KOL</span>unu sallayarak işaret ediyorsun.",
+      "deep_dive": "A1-A2 seviyesinde 'Call' için iki basit kuralı bilmelisin:<br><br>1. <b>Telefonla aramak:</b> Araya hiçbir edat girmez. Direkt kişiyi söylersin. 👉 <i>Call the police (Polisi ara).</i><br><br>2. <b>İsimle hitap etmek:</b> Kendini tanıtırken veya lakap takarken çok sık kullanılır. 👉 <i>My name is Ahmet, but call me Ali (Bana Ali de).</i>",
+      "grammar_tip": "Geçmiş zaman (V2) hali düzenlidir. Sonuna -ed alır ve 'Called' (kold) olarak okunur.",
+      "common_mistakes": "Türkçede 'Bana telefon et' derken yönelme kullanırız, bu yüzden öğrenciler 'Call to me' deme hatasına çok düşer. İngilizcede 'to' ASLA kullanılmaz. Doğrusu sadece 'Call me' şeklindedir.",
+      "examples": [
+        { "level": "Temel", "en": "Call the doctor.", "tr": "Doktoru ara.", "ph": "Kol dı doktır." },
+        { "level": "Temel", "en": "Don't call me again.", "tr": "Beni bir daha arama.", "ph": "Dont kol mi egeyn." },
+        { "level": "Orta", "en": "Please, call me John.", "tr": "Lütfen, bana John de.", "ph": "Pliiz, kol mi Con." }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "Where are you?", "tr": "Neredesin?", "ph": "Ver ar yu?" },
+      { "sender": "B", "en": "I am at work.", "tr": "İşteyim.", "ph": "Ay em et vörk." },
+      { "sender": "A", "en": "Can I call you later?", "tr": "Seni sonra arayabilir miyim?", "ph": "Ken ay kol yu leytır?" },
+      { "sender": "B", "en": "Yes, call me at five.", "tr": "Evet, beni beşte ara.", "ph": "Yes, kol mi et fayv." }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Yurtdışındasın ve adın Abdurrahman ama yabancılar söyleyemiyor. Onlara 'Bana Apo diyebilirsiniz' demek için hangisini kullanırsın?", "options": ["Say me Apo", "Make me Apo", "Do me Apo", "Call me Apo"], "answer": 3, "explanation": "İngilizcede birine bir isimle veya lakapla seslenilmesini istemek için 'Call me ...' kalıbı kullanılır." },
+        { "type": "audio", "audio_text": "Call the police.", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Polisi ara.", "Polis geliyor.", "Polise sor.", "Beni ara."], "answer": 0, "explanation": "Call = aramak, the police = polisi. Acil durumlarda kullanman gereken en temel cümledir." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Beni yarın ara.", "words": ["tomorrow", "me", "Call"], "correct_order": ["Call", "me", "tomorrow"], "explanation": "Emir cümlesi olduğu için fiil (Call) başa gelir. Ardından kimi arayacağı (me) ve zaman (tomorrow) eklenir." },
+        { "type": "typing", "q": "İngilizcede telefonla 'aramak' kelimesini yaz:", "answer": "call", "explanation": "İngilizcede telefonla aramak veya birisine lakapla seslenmek 'call' olarak yazılır." }
+      ]
+    }
+  },
+  {
+    "en": "Change",
+    "phonetic_tr": "ÇEYNC",
+    "tr": "değiştirmek / para üstü",
+    "example_en": "Keep the change.",
+    "example_tr": "Para üstü kalsın.",
+    "example_phonetic_tr": "Kiip dı çeync.",
+    "lesson": {
+      "title": "Change",
+      "meaning": "Bir şeyi farklı bir hale getirmek, yenisiyle değiştirmek veya bozuk para/para üstü.",
+      "memory_hook": "Cebindeki bozuk paralar yürürken şangır şungur <span class='text-blue-500 font-black bg-white px-1 rounded'>ÇEYN</span>ç (change) diye ses çıkararak sana <span class='text-blue-500 font-black bg-white px-1 rounded'>PARA ÜSTÜ</span> olduğunu hatırlatıyor.",
+      "deep_dive": "A1-A2 seviyesinde bu kelimenin fiil halinden (değiştirmek) ziyade isim haline (para üstü) çok dikkat etmelisin. Yurtdışında bir restorana veya taksiye bindiğinde bahşiş bırakmak istersen sihirli formül şudur: <b>Keep the change</b> (Para üstü kalsın).",
+      "grammar_tip": "Yolculuk yaparken otobüs veya tren değiştirmek/aktarma yapmak için de bu kelime kullanılır. 👉 <i>Change trains (Tren değiştirmek)</i>.",
+      "common_mistakes": "'Üstümü değiştirmem lazım' derken kelimesi kelimesine çeviri yapıp 'I need to change my top' DENMEZ. Doğrusu 'I need to change my clothes' (Kıyafetlerimi değiştirmem lazım) şeklindedir.",
+      "examples": [
+        { "level": "Temel", "en": "Change your shoes.", "tr": "Ayakkabılarını değiştir.", "ph": "Çeync yor şuuz." },
+        { "level": "Temel", "en": "Here is your change.", "tr": "İşte para üstünüz.", "ph": "Hiir iz yor çeync." },
+        { "level": "Orta", "en": "I need to change my password.", "tr": "Şifremi değiştirmem gerekiyor.", "ph": "Ay niid tu çeync may pasvörd." }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "Here is 20 dollars.", "tr": "İşte 20 dolar.", "ph": "Hiir iz tventi dalırs." },
+      { "sender": "B", "en": "Your coffee is 5 dollars. One second...", "tr": "Kahveniz 5 dolar. Bir saniye...", "ph": "Yor kafi iz fayv dalırs. Van sekınd..." },
+      { "sender": "A", "en": "Keep the change.", "tr": "Para üstü kalsın.", "ph": "Kiip dı çeync." },
+      { "sender": "B", "en": "Oh, thank you very much!", "tr": "Oh, çok teşekkür ederim!", "ph": "O, tenk yu veri maç!" }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Taksiciye 50 dolar verdin ve taksimetre 45 dolar yazdı. Bahşiş bırakmak (para üstü kalsın demek) için hangisini söylersin?", "options": ["Money is yours", "No money back", "Keep the change", "Change the money"], "answer": 2, "explanation": "'Keep the change' (Para üstünü tut/Para üstü kalsın) İngilizce konuşulan ülkelerde en yaygın bahşiş bırakma cümlesidir." },
+        { "type": "audio", "audio_text": "Change your clothes.", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Kıyafetlerini satın al.", "Para üstünü al.", "Kıyafetlerini değiştir.", "Ayakkabılarını giy."], "answer": 2, "explanation": "Change = değiştirmek, your clothes = kıyafetlerini. Cümle bir emirdir." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Para üstü kalsın.", "words": ["the", "Keep", "change"], "correct_order": ["Keep", "the", "change"], "explanation": "Keep (tut/sakla) ve change (para üstü). İkisi birleşince 'Para üstü kalsın' kalıbı oluşur." },
+        { "type": "typing", "q": "İngilizcede 'değiştirmek' veya 'para üstü' kelimesini yaz:", "answer": "change", "explanation": "Her iki anlamı da taşıyan İngilizce kelime 'change'dir." }
+      ]
+    }
+  }
+
+,
+  {
+    "en": "Come",
+    "phonetic_tr": "KAM",
+    "tr": "gelmek",
+    "example_en": "Come here, please.",
+    "example_tr": "Lütfen buraya gel.",
+    "example_phonetic_tr": "Kam hiir, pliiz.",
+    "lesson": {
+      "title": "Come",
+      "meaning": "Bulunduğunuz yere veya konuşmacının yanına doğru yapılan hareketi ifade eder.",
+      "memory_hook": "Issız bir yolda yürüyorsun. Birden karşıdan devasa bir <span class='text-blue-500 font-black bg-white px-1 rounded'>KAM</span>yon korna çalarak üstüne doğru <span class='text-blue-500 font-black bg-white px-1 rounded'>GELİYOR</span>.",
+      "deep_dive": "'Come' ve 'Go' genelde karıştırılır. Formül çok nettir: Hareketin yönü kime doğru?<br><br>👉 Biri senin bulunduğun yere yaklaşıyorsa <b>'Come' (Gelmek)</b> kullanırsın. <i>(Come to my room - Odama gel)</i>.<br><br>👉 Sen bulunduğun yerden başka bir yere uzaklaşıyorsan <b>'Go' (Gitmek)</b> kullanırsın. <i>(Go to your room - Odana git)</i>.",
+      "grammar_tip": "Geçmiş zaman (V2) hali düzensizdir ve 'Came' (keym) olarak yazılır/okunur.",
+      "common_mistakes": "'Eve gel' demek için 'Come to home' DENMEZ. 'Home' kelimesi İngilizcede yönelme edatı (to) almaz. Doğrusu sadece 'Come home' şeklindedir.",
+      "examples": [
+        { "level": "Temel", "en": "Come in.", "tr": "İçeri gel.", "ph": "Kam in." },
+        { "level": "Temel", "en": "Come with me.", "tr": "Benimle gel.", "ph": "Kam vit mi." },
+        { "level": "Orta", "en": "Can you come tomorrow?", "tr": "Yarın gelebilir misin?", "ph": "Ken yu kam tumarrov?" }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "Where are you?", "tr": "Neredesin?", "ph": "Ver ar yu?" },
+      { "sender": "B", "en": "I am at home.", "tr": "Evdeyim.", "ph": "Ay em et hom." },
+      { "sender": "A", "en": "Can you come to the park?", "tr": "Parka gelebilir misin?", "ph": "Ken yu kam tu dı park?" },
+      { "sender": "B", "en": "Yes, I am coming right now.", "tr": "Evet, hemen şimdi geliyorum.", "ph": "Yes, ay em kaming rayt nav." }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Arkadaşın kapıda bekliyor. Ona 'İçeri gel' demek için hangisini söylersin?", "options": ["Go out", "Come in", "Sit down", "Stand up"], "answer": 1, "explanation": "'Come in' içeri gelmek demektir. Dışarıdan senin olduğun yere doğru bir hareket olduğu için 'come' kullanılır." },
+        { "type": "audio", "audio_text": "I am coming.", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Gidiyorum.", "Uyuyorum.", "Geliyorum.", "Buradayım."], "answer": 2, "explanation": "Come = Gelmek. Sonuna -ing takısı aldığında ve 'am' ile kullanıldığında 'Şu an geliyorum' anlamı katar." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Benimle gel.", "words": ["me", "Come", "with"], "correct_order": ["Come", "with", "me"], "explanation": "Emir cümlesi olduğu için Come başa gelir. 'With' (ile) ve 'me' (ben) birleşerek 'benimle' anlamı katar." },
+        { "type": "typing", "q": "İngilizcede 'gelmek' kelimesini yaz:", "answer": "come", "explanation": "İngilizcede gelmek kelimesi 'come' olarak yazılır." }
+      ]
+    }
+  },
+  {
+    "en": "Do",
+    "phonetic_tr": "DU",
+    "tr": "yapmak / yardımcı fiil",
+    "example_en": "Do your homework.",
+    "example_tr": "Ödevini yap.",
+    "example_phonetic_tr": "Du yor homvörk.",
+    "lesson": {
+      "title": "Do",
+      "meaning": "Bir işi/görevi yapmak. Aynı zamanda geniş zamanda soru sormak ve olumsuz yapmak için kullanılan gizli bir kahramandır (yardımcı fiil).",
+      "memory_hook": "Spor salonundasın, hocan şınav çekerken bağırıyor: 'Bunu <span class='text-blue-500 font-black bg-white px-1 rounded'>DU</span>vara karşı <span class='text-blue-500 font-black bg-white px-1 rounded'>YAP</span>!'",
+      "deep_dive": "A1-A2 seviyesinde 'Do'nun İKİ FARKLI GÖREVİ olduğunu bilmek hayati önem taşır:<br><br><b>1. Asıl Fiil Olarak (Yapmak):</b> Günlük işleri ve görevleri anlatır. <i>(Ortaya sıfırdan bir nesne çıkıyorsa 'Make' kullanırız, kek yapmak gibi. İş ve görevler için 'Do' kullanırız).</i> 👉 <i>Do homework (Ödev yapmak).</i><br><br><b>2. Yardımcı Fiil Olarak (Geniş Zaman):</b> Cümlede hareket bildiren bir fiil varsa (koşmak, bilmek, sevmek) ve I/You/We/They öznelerinden biri kullanılıyorsa:<br>❓ <b>Soru yaparken:</b> Cümlenin en başına geçer. Çevirisi 'yapar mısın?' ekidir. 👉 <i><b>Do</b> you know? (Biliyor <b>musun?</b>)</i><br>❌ <b>Olumsuz yaparken:</b> Öznenin yanına 'not' alarak <b>Don't</b> (do not) olur. 👉 <i>I <b>don't</b> know (Bilmi<b>yorum</b>).</i>",
+      "grammar_tip": "Geniş zamanda özne He, She veya It (O) ise, 'Do' kılık değiştirir ve <b>'Does' (daz)</b> olur. Olumsuzu ise <b>'Doesn't'</b> olur. 👉 <i>Does he know? (O biliyor mu?)</i>",
+      "common_mistakes": "'İngilizce konuşur musun?' derken 'Are you speak English?' KESİNLİKLE YANLIŞTIR. İçinde hareket/eylem olan geniş zaman cümlelerinde 'Am/Is/Are' kullanılmaz. Doğrusu: <b>Do you</b> speak English?",
+      "examples": [
+        { "level": "Temel", "en": "Just do it.", "tr": "Sadece yap.", "ph": "Cast du it." },
+        { "level": "Temel", "en": "I don't care.", "tr": "Umurumda değil.", "ph": "Ay dont ker." },
+        { "level": "Orta", "en": "Do you like apples?", "tr": "Elma sever misin?", "ph": "Du yu layk epıls?" }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "What do you do?", "tr": "Ne iş yapıyorsun?", "ph": "Vat du yu du?" },
+      { "sender": "B", "en": "I am a teacher. Do you work?", "tr": "Ben bir öğretmenim. Sen çalışıyor musun?", "ph": "Ay em e tiiçır. Du yu vörk?" },
+      { "sender": "A", "en": "No, I don't work. I am a student.", "tr": "Hayır, çalışmıyorum. Öğrenciyim.", "ph": "No, ay dont vörk. Ay em e stüudınt." },
+      { "sender": "B", "en": "Do your homework then!", "tr": "Ödevini yap o zaman!", "ph": "Du yor homvörk den!" }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Yeni tanıştığın birine 'Kahve sever misin?' diye soracaksın. En doğru İngilizce kalıp hangisidir?", "options": ["Are you like coffee?", "You like coffee?", "Do you like coffee?", "Make you like coffee?"], "answer": 2, "explanation": "İçinde fiil (like/sevmek) olan geniş zaman sorularında I, You, We, They özneleri için cümlenin en başına yardımcı fiil olarak 'Do' getirilmek zorundadır." },
+        { "type": "audio", "audio_text": "What do you do?", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Ne yapmak istiyorsun?", "Nasılsın?", "Ne iş yapıyorsun?", "Ne bekliyorsun?"], "answer": 2, "explanation": "'What do you do?' İngilizcede karşı tarafın mesleğini sormak için kullanılan en standart kalıptır." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Seni tanımıyorum.", "words": ["you", "don't", "know", "I"], "correct_order": ["I", "don't", "know", "you"], "explanation": "Geniş zamanda olumsuz cümle kurarken özne (I) ile fiil (know) arasına 'don't' getirilir." },
+        { "type": "typing", "q": "İngilizcede genel işleri 'yapmak' anlamına gelen ve soru sorarken başa gelen kelimeyi yaz:", "answer": "do", "explanation": "Hem yapmak anlamına gelen hem de geniş zamanın yardımcı fiili olan kelime 'do'dur." }
+      ]
+    }
+  }
+
+,
+  {
+    "en": "Expect",
+    "phonetic_tr": "EKSPEKT",
+    "tr": "beklemek / ummak",
+    "example_en": "I didn't expect this.",
+    "example_tr": "Bunu beklemiyordum.",
+    "example_phonetic_tr": "Ay didınt ekspekt dis.",
+    "lesson": {
+      "title": "Expect",
+      "meaning": "Bir şeyin olacağına veya birinin geleceğine inanmak, zihinsel olarak beklemek.",
+      "memory_hook": "Sınavdan <span class='text-blue-500 font-black bg-white px-1 rounded'>EKSİ</span> puan aldın ama çalıştığın için aslında <span class='text-blue-500 font-black bg-white px-1 rounded'>PEK</span> iyi bir not <span class='text-blue-500 font-black bg-white px-1 rounded'>BEKLİYORDUN</span>.",
+      "deep_dive": "A1-A2 seviyesindeki öğrencilerin en çok yaptığı hata 'Wait' ve 'Expect' fiillerini karıştırmaktır.<br><br>👉 <b>Wait:</b> Fiziksel olarak zamanın geçmesini beklemektir. <i>(Wait for the bus - Otobüs beklemek)</i><br><br>👉 <b>Expect:</b> Zihinsel olarak bir şeyin olmasını ummak, tahmin etmektir. <i>(Expect a good news - İyi bir haber beklemek)</i>.",
+      "grammar_tip": "İngilizcede hamile kadınlar için 'She is expecting' (O bekliyor) kalıbı kullanılır. Yani cümlede hiçbir şey söylenmese bile 'Bebek bekliyor' anlamı taşır.",
+      "common_mistakes": "'Ondan iyi bir hediye bekliyorum' derken 'I wait a good gift' DENMEZ! Hediye otobüs veya tren değildir, durakta fiziksel olarak beklemezsin, zihninde umut edersin. Doğrusu: 'I expect a good gift'.",
+      "examples": [
+        { "level": "Temel", "en": "What do you expect?", "tr": "Ne bekliyorsun? (Ne umuyorsun?)", "ph": "Vat du yu ekspekt?" },
+        { "level": "Temel", "en": "Don't expect too much.", "tr": "Çok fazla beklentiye girme.", "ph": "Dont ekspekt tu maç." },
+        { "level": "Orta", "en": "I am expecting a package today.", "tr": "Bugün bir kargo bekliyorum.", "ph": "Ay em ekspekting e pekıc tudey." }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "Did you pass the exam?", "tr": "Sınavı geçtin mi?", "ph": "Did yu pas dı igzem?" },
+      { "sender": "B", "en": "No, I failed.", "tr": "Hayır, kaldım.", "ph": "No, ay feyld." },
+      { "sender": "A", "en": "Really? I didn't expect this!", "tr": "Gerçekten mi? Bunu beklemiyordum!", "ph": "Riyıli? Ay didınt ekspekt dis!" },
+      { "sender": "B", "en": "Me neither. The exam was very hard.", "tr": "Ben de. Sınav çok zordu.", "ph": "Mi niidır. Dı igzem vaz veri hard." }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Durakta yağmur altında otobüs gelmesini bekliyorsun. Bunu ifade ederken hangi fiili kullanırsın?", "options": ["Make", "Expect", "Wait", "Do"], "answer": 2, "explanation": "Fiziksel olarak zamanın geçmesini beklediğin durumlarda (durakta otobüs veya arkadaşını beklemek gibi) 'Wait' kullanılır. Zihinsel beklentiler/ummalar için 'Expect' kullanılır." },
+        { "type": "audio", "audio_text": "I didn't expect this.", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Bunu beklemiyordum.", "Otobüs beklemiyorum.", "Seni bekledim.", "Bunu yapmak istemiyorum."], "answer": 0, "explanation": "Didn't = geçmiş zaman olumsuz eki, expect = ummak/beklemek, this = bunu. Cümle şaşkınlık belirten 'Bunu beklemiyordum' anlamına gelir." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Çok fazla şey bekleme.", "words": ["too", "expect", "much", "Don't"], "correct_order": ["Don't", "expect", "too", "much"], "explanation": "İngilizcede emir kipinin olumsuzu 'Don't' ile başlar. Don't expect (bekleme), too much (çok fazla şey)." },
+        { "type": "typing", "q": "İngilizcede zihinsel olarak 'ummak, beklemek' kelimesini yaz:", "answer": "expect", "explanation": "Fiziksel bekleme dışındaki zihinsel beklentiler 'expect' ile ifade edilir." }
+      ]
+    }
+  },
+  {
+    "en": "Fall",
+    "phonetic_tr": "FOL",
+    "tr": "düşmek / sonbahar",
+    "example_en": "Don't fall down.",
+    "example_tr": "Yere düşme.",
+    "example_phonetic_tr": "Dont fol davn.",
+    "lesson": {
+      "title": "Fall",
+      "meaning": "Yere veya aşağıya doğru düşmek. Ayrıca Amerikan İngilizcesinde 'Sonbahar' mevsimi demektir.",
+      "memory_hook": "Kışın yerler buz tuttuğunda yanlışlıkla yerdeki <span class='text-blue-500 font-black bg-white px-1 rounded'>FOL</span>yoya basıp kayıyorsun ve yere <span class='text-blue-500 font-black bg-white px-1 rounded'>DÜŞÜYORSUN</span>.",
+      "deep_dive": "A1-A2 seviyesinde bilmen gereken kural: İnsanın yere düşmesini anlatırken genelde tek başına 'fall' demek yerine, aşağıya doğru hareket olduğunu vurgulamak için <b>Fall down</b> (yere düşmek) kalıbı kullanılır.",
+      "grammar_tip": "Geçmiş zaman (V2) hali düzensizdir. 'Falled' denmez, doğrusu 'Fell' (fel) şeklindedir. 👉 <i>I fell down (Yere düştüm).</i>",
+      "common_mistakes": "'Bardağı düşürdüm' demek için 'I falled the glass' DENMEZ. Kendi kendine, yerçekimiyle düşmek 'fall'dur. Elindeki bir nesneyi yere düşürmek ise 'drop' fiilidir. Doğrusu: I dropped the glass.",
+      "examples": [
+        { "level": "Temel", "en": "Be careful, don't fall.", "tr": "Dikkatli ol, düşme.", "ph": "Bi kerfıl, dont fol." },
+        { "level": "Temel", "en": "Leaves fall in autumn.", "tr": "Yapraklar sonbaharda düşer.", "ph": "Liivz fol in odım." },
+        { "level": "Orta", "en": "I fell down the stairs.", "tr": "Merdivenlerden aşağı düştüm.", "ph": "Ay fel davn dı steyrs." }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "Are you okay?", "tr": "İyi misin?", "ph": "Ar yu okey?" },
+      { "sender": "B", "en": "No, my leg hurts.", "tr": "Hayır, bacağım ağrıyor.", "ph": "No, may leg hörts." },
+      { "sender": "A", "en": "What happened?", "tr": "Ne oldu?", "ph": "Vat hepınd?" },
+      { "sender": "B", "en": "I fell down in the street.", "tr": "Sokakta yere düştüm.", "ph": "Ay fel davn in dı striit." }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Yolda yürürken ayağın takıldı ve yere düştün. Arkadaşına durumu anlatırken hangi kelimeyi kullanırsın?", "options": ["I falled down", "I dropped down", "I fell down", "I falling down"], "answer": 2, "explanation": "'Fall' fiilinin geçmiş zamanı (V2) kural dışıdır ve 'Fell' olur. İnsanın düşmesi 'fall down' kalıbıyla söylenir." },
+        { "type": "audio", "audio_text": "Don't fall down.", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Sonbahar geldi.", "Aşağı inme.", "Yere düşme.", "Bardağı düşürme."], "answer": 2, "explanation": "Don't = yapma, fall down = yere düşmek. Cümle 'Yere düşme' anlamına gelen bir uyarıdır." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Dikkatli ol, düşme.", "words": ["fall", "careful,", "Be", "don't"], "correct_order": ["Be", "careful,", "don't", "fall"], "explanation": "İngilizcede 'dikkatli ol' kalıbı 'Be careful' ile başlar. Ardından olumsuz emir kalıbı olan 'don't fall' gelir." },
+        { "type": "typing", "q": "İngilizcede 'düşmek' veya Amerikan İngilizcesinde 'sonbahar' anlamına gelen kelimeyi yaz:", "answer": "fall", "explanation": "Her iki anlamı da taşıyan İngilizce kelime 'fall'dur." }
+      ]
+    }
+  },
+  {
+    "en": "Feel",
+    "phonetic_tr": "FİİL",
+    "tr": "hissetmek",
+    "example_en": "I feel good.",
+    "example_tr": "İyi hissediyorum.",
+    "example_phonetic_tr": "Ay fiil gud.",
+    "lesson": {
+      "title": "Feel",
+      "meaning": "Duygusal veya fiziksel bir durumu yaşamak, hissetmek.",
+      "memory_hook": "O kadar çok yemek yedin ki artık kendini kocaman, ağır bir <span class='text-blue-500 font-black bg-white px-1 rounded'>FİL</span> gibi <span class='text-blue-500 font-black bg-white px-1 rounded'>HİSSEDİYORSUN</span>.",
+      "deep_dive": "A1-A2 seviyesinde duygularını ve sağlığını anlatmak için formül çok basittir:<br><b>Feel + Sıfat (Durum).</b><br><br>👉 <i>Feel happy (Mutlu hissetmek)</i><br>👉 <i>Feel sick (Hasta hissetmek)</i>",
+      "grammar_tip": "Geçmiş zaman (V2) hali düzensizdir. 'Feeled' KESİNLİKLE denmez, doğrusu 'Felt' (felt) şeklindedir.",
+      "common_mistakes": "Türkçede 'Kendimi iyi hissediyorum' deriz ancak İngilizcede 'myself' (kendimi) eklemeye gerek yoktur. 'I feel myself good' demek ÇOK YANLIŞTIR. Doğrusu sadece 'I feel good' denmelidir.",
+      "examples": [
+        { "level": "Temel", "en": "How do you feel?", "tr": "Nasıl hissediyorsun?", "ph": "Hav du yu fiil?" },
+        { "level": "Temel", "en": "I feel very tired.", "tr": "Çok yorgun hissediyorum.", "ph": "Ay fiil veri tayırd." },
+        { "level": "Orta", "en": "She felt bad yesterday.", "tr": "O dün kötü hissetti.", "ph": "Şi felt bed yestırdey." }
+      ]
+    },
+    "conversation": [
+      { "sender": "A", "en": "You don't look well.", "tr": "İyi görünmüyorsun.", "ph": "Yu dont luk vel." },
+      { "sender": "B", "en": "I feel sick.", "tr": "Hasta hissediyorum.", "ph": "Ay fiil sik." },
+      { "sender": "A", "en": "Do you want to go home?", "tr": "Eve gitmek ister misin?", "ph": "Du yu vant tu go hom?" },
+      { "sender": "B", "en": "Yes, I need to sleep.", "tr": "Evet, uyumam lazım.", "ph": "Yes, ay niid tu sliip." }
+    ],
+    "quiz": {
+      "questions": [
+        { "type": "multiple", "q": "Hastalandın ve 'Kendimi kötü hissediyorum' diyeceksin. En doğru kullanım hangisidir?", "options": ["I feel myself bad", "I am feeling myself bad", "I feel bad", "I do feel bad"], "answer": 2, "explanation": "İngilizcede feel fiili ile birlikte 'myself' (kendimi) kullanılmaz. Doğrudan 'I feel' (Hissediyorum) + 'bad' (kötü) formülü kullanılır." },
+        { "type": "audio", "audio_text": "How do you feel?", "q": "Dinlediğin cümlenin Türkçe anlamı nedir?", "options": ["Ne yapmak istiyorsun?", "Nasıl hissediyorsun?", "Hasta mısın?", "Kendini nasıl görüyorsun?"], "answer": 1, "explanation": "How = nasıl, do you feel = hissediyorsun. Karşı tarafın halini hatrını, durumunu sormak için kullanılır." },
+        { "type": "builder", "q": "Kelimeleri dizerek cümleyi oluştur:", "tr_hint": "Çok yorgun hissediyorum.", "words": ["feel", "I", "tired", "very"], "correct_order": ["I", "feel", "very", "tired"], "explanation": "Özne ile başlarız (I). Ardından fiil (feel) ve hissettiğimiz durum (very tired) gelir." },
+        { "type": "typing", "q": "İngilizcede 'hissetmek' kelimesini yaz:", "answer": "feel", "explanation": "İngilizcede hissetmek kelimesi 'feel' olarak yazılır." }
+      ]
+    }
+  }
+
+
+
+
+]
